@@ -1,0 +1,23 @@
+# dependencies & build
+node_modules/
+web/node_modules/
+web/dist/
+dist/
+*.tsbuildinfo
+
+# data, uploads & secrets
+data/
+*.vault-key
+.env
+.env.local
+
+# os / editor / test artifacts
+*.log
+.DS_Store
+.vscode/
+.playwright-mcp/
+*_*.png
+*_*.jpeg
+cc-*.png
+page-*.png
+console-*.log
